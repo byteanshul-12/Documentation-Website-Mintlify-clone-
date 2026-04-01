@@ -1,8 +1,9 @@
-#main-bg{
-    background-image: url(./Assets/Images/bg-light.svg);
+#bg-main-cover{
+    background-image: url(./Assets/Images/bg-light.webp);
+
 }
 
-.bg-image-main{
+.bg-main-cover-class{
     z-index: -1;
     background-position: 50%;
     background-repeat: no-repeat;

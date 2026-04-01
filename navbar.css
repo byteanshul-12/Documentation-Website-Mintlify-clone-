@@ -1,31 +1,16 @@
 *{
     margin:0px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:normal;
+    font-style: normal;
+    box-sizing: border-box;
+    margin: 0;
+    border:0;
+    padding: 0;
+}
     
-}
-#header-parent{
-    display: flex;
-    justify-content: space-between;
-    justify-items: center;
-    border:2px solid black ;
-    margin-top:14px;
-}
-#first-nav-logo{
-    display:flex;
-
-}
-#middle-nav-bar{
-    display:flex;
-
-}
-#last-nav-button{
-    display:flex;
-}
-
-#middle-nav-items{
-    display:flex;
+#nav-holder-main-id{
+    border:2px solid black;
     
-}
-
-.nav-class-listitem{
-    list-style: none;
 }
