@@ -1,12 +1,180 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mintlify</title>
-</head>
-<body>
-    <div id="bg-main-cover" class="bg-main-cover-class">
+
+    <!-- //place to link the external css file // -->
+
+    <link href="bg.css" rel="stylesheet" />
+    <link href="navbar.css" rel="stylesheet" />
+    <link href="font.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="bg-main-cover" class="bg-main-cover-class"></div>
+    <header id="header-parents-main" class="header-parent-main-class">
+      <div id="main-div-holding-all-div-id">
+        <div id="first-div-holding-logo-id">
+          <li>
+            <img id="logo-img-id" src="./Assets/Images/mintlify-wordmark.svg" />
+          </li>
+        </div>
+        <div id="second-div-holding-toolbar-id">
+          <li class="toolbar-list-class">Resources</li>
+          <li class="toolbar-list-class">Documentation</li>
+          <li class="toolbar-list-class">Customers</li>
+          <li class="toolbar-list-class">Blog</li>
+          <li class="toolbar-list-class">Pricing</li>
+        </div>
+        <div id="third-div-holding-buttom-id">
+          <a id="first-button-id" class="first-button-class" data-slot="button"
+            >Contact Sales</a
+          >
+          <button data-slot="button" id="second-button-id">
+            Start for free
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- code for middle text  -->
+    <div id="middle-text-id">
+      <div id="landing-text-holder">
+        <div id="landing-text-id">The Intelligent Knowledge Platform</div>
+      </div>
+      <div id="lead-text-holder">
+        <div id="lead-text-id">
+          Helping teams create and maintain world-class documentation built for
+          both humans and AI
+        </div>
+      </div>
+      <div id="form-text-id">
+        <form id="form-for-email-id">
+          <input
+            type="email"
+            required
+            inputmode="email"
+            autocomplete="email"
+            placeholder="Email Address"
+            id="input-place-for-form"
+            value
+          />
+          <button
+            id="button-for-email-form-id"
+            data-slot="button"
+            type="submit"
+          >
+            Start now
+          </button>
+        </form>
+      </div>
     </div>
-</body>
+
+    <!-- code for fly image -->
+    <div id="hero-image-holder-id">
+      <img src="./Assets/Images/hero-image-light.svg" id="hero-img-id" />
+    </div>
+
+    <section id="company-client-logo-section">
+      <div id="company-client-holder-id">
+        <div id="Antropic-logo-id">
+          <img
+            id="image-anthropic-logo-img"
+            src="./Assets/Images/anthropic-text.svg"
+          />
+        </div>
+        <div id="coinbase-logo-id">
+          <img
+            id="image-coinbase-logo-id"
+            src="./Assets/Images/Coinbase--Streamline-Simple-Icons.svg"
+          />
+        </div>
+        <div id="microsoft-logo-id">
+          <img
+            id="image-mircosoft-logo-id"
+            src="./Assets/Images/microsoft-svgrepo-com 6.26.17 PM.svg"
+          />
+        </div>
+        <div id="perplexity-logo-id">
+          <img
+            id="image-perplexity-logo-id"
+            src="./Assets/Images/Primary Dark@2x.png"
+          />
+        </div>
+        <div id="hubspot-logo-id">
+          <img
+            id="image-hubspot-logo-id"
+            src="./Assets/Images/hubspot-svgrepo-com.svg"
+          />
+        </div>
+        <div id="notion-logo-id">
+          <img
+            id="image-notion-logo-id"
+            src="./Assets/Images/notion-logo.svg"
+          />
+        </div>
+        <div id="paypal-logo-id">
+          <img
+            id="image-paypal-id"
+            src="./Assets/Images/paypal-logo-svgrepo-com.svg"
+          />
+        </div>
+        <div id="lovable-logo-id">
+          <img id="image-lovable-id" src="./Assets/Images/loavable.svg" />
+        </div>
+      </div>
+    </section>
+
+    <!-- boiler plate code for hero-section -->
+
+    <section id="section-for-hero-text">
+      <div id="holder-for-hero-text-id">
+        <div id="h2-holder-id">
+          <h2 id="main-hero-text-id">Built for the Intelligence age</h2>
+        </div>
+
+        <div id="para-holder-id">
+          <p id="info-text-hero-id">
+            Integrate AI into every part of your docs lifecycle. Woven into how
+            your knowledge is written, maintained, and understood by both users
+            and LLMs
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- code for the card section is here -->
+    <section id="cards-hero-section-id">
+
+      <div id="hero-card-div-holder-id">
+
+        <div id="first-div-id">
+          <div id="card1-text-holder-id">
+            <p class="card-heading-para-class">LLMs.TXT & MCP</p>
+            <h3 class="card-h3-class">Built for both people and AI</h3>
+            <p class="card-fotter-text-id">
+              Ensure your product shows up in the AI workflows users already
+              rely on. We support llms.txt, MCP, and whatever comes next.
+            </p>
+            </div>
+          <div id="card1-svg-holder-id">some svg here</div>
+        </div>
+        <div id="second-div-id">
+          <div id="card2-text-holder-id">
+             <p class="card-heading-para-class">AGENT</p>
+            <h3 class="card-h3-class"> Self-updating knowledge management</h3>
+            <p class="card-fotter-text-id">
+              Draft, edit, and maintain content with a context-aware agent. Move
+              faster and more consistently without the documentation debt.
+            </p>
+          </div>
+          <div id="card2-svg-holder-id">
+            some svg here
+           
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
 </html>
